@@ -1,1 +1,0 @@
-Creat per Eric Quintana
